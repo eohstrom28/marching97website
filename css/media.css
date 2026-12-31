@@ -5,6 +5,13 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'Hammersmith';
+    src: url('../assets/fonts/Hammersmith.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
 @media (width >= 768px) {
     #main-content {
         margin-left: auto;
@@ -50,7 +57,24 @@ h1 {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    gap: 50px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: 'Hammersmith';
+    background-color: #D5C5B8;
+    color: #4A321B;
+    padding: 10px;
+    border-radius: 30px;
 }
 
 .photo-row {
